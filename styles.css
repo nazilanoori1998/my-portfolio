@@ -233,7 +233,6 @@ body {
 .photo-desk {
     position: relative;
     height: 500px;
-    /* ایجاد فضای کافی برای پخش شدن عکس‌ها */
     margin-top: 40px;
 }
 
@@ -243,12 +242,9 @@ body {
     /* برای اینکه عکس‌ها بتوانند روی هم قرار بگیرند */
     background-color: #ffffff;
     padding: 12px 12px 25px 12px;
-    /* پایین کادر را پهن‌تر می‌کنیم تا شبیه پلاروید شود */
     border-radius: 4px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-    /* سایه واقعی برای حس سه بعدی بودن */
     width: 200px;
-    /* عرض هر عکس */
     transition: all 0.3s ease;
     /* انیمیشن نرم موقع حرکت دادن موس */
     cursor: pointer;
@@ -315,7 +311,6 @@ body {
     margin-top: 50px;
     margin-bottom: 50px;
     flex-wrap: wrap;
-    /* اگر صفحه کوچک شد، عکس‌ها اتوماتیک به خط بعدی بروند */
 }
 
 /* --------------------------------------- استایل مشترک قاب پلاروید افقی */
@@ -324,7 +319,6 @@ body {
     padding: 12px 12px 20px 12px;
     border-radius: 4px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
-    /* سایه نرم زیر عکس‌ها */
     width: 220px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
@@ -369,7 +363,6 @@ body {
     transform: rotate(0deg) scale(1.08);
     /* صاف شدن و بزرگ‌نمایی */
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
-    /* عمیق‌تر شدن سایه */
     z-index: 5;
 }
 
@@ -465,5 +458,21 @@ body {
     .btn-contact {
         width: 100%;
         box-sizing: border-box;
+    }
+
+    .timeline-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .photo-desk {
+        position: relative;
+        margin-top: 20px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .polaroid {
+        width: 160px;
     }
 }
